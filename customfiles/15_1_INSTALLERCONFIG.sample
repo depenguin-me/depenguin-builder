@@ -2,7 +2,7 @@ DISTRIBUTIONS="kernel.txz base.txz"
 BSDINSTALL_DISTSITE="https://download.freebsd.org/releases/amd64/15.1-RELEASE/"
 BSDINSTALL_DISTDIR="/tmp"
 INTERFACES="%%interface%%"
-RELEASE="15.0"
+RELEASE="15.1"
 GEOM="%%disks%%"
 export GEOM
 GEOMTYPE="%%disktype%%"
