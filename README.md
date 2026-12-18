@@ -15,7 +15,7 @@ Set remote host settings in `~/.ssh/config`:
     Host depenguin-me-builder
       User myuser
       HostName myactualhost.example.org
-      IdentityFile ~/.ssh/id_rsa
+      IdentityFile ~/.ssh/PRIVATEKEY
 
 Then set remote host and path in `settings.sh`; this file must be created:
 
@@ -42,10 +42,10 @@ Optionally configure variables in `build.sh`, such as output filename and source
 ### Run the build script
 When ready, run `build.sh` with flags.
 
-> First-time script is run will download a FreeBSD install cd at 750MiB, or over 4Gb for FreeBSD 15.0
+> First-time script is run will download a FreeBSD install cd at 750MiB, or over 4Gb for FreeBSD 15.0 - 15.2
 
 To build the basic setup and upload to your remote destination:
 
-    ./build.sh -u 15.1
+    ./build.sh -u 15.2
 
 End of File
