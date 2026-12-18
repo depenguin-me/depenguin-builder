@@ -53,11 +53,10 @@ fi
   > INSTALLERCONFIG.active
 
 # download source files
-#legacy#export DISTRIBUTIONS="kernel.txz base.txz"
-#legacy#export BSDINSTALL_DISTDIR="/tmp"
-#legacy#export BSDINSTALL_DISTSITE="https://download.freebsd.org/releases/amd64/15.2-RELEASE/"
-export COMPONENTS="base debug"
-#legacy#bsdinstall distfetch
+export DISTRIBUTIONS="kernel.txz base.txz"
+export BSDINSTALL_DISTDIR="/tmp"
+export BSDINSTALL_DISTSITE="https://download.freebsd.org/releases/amd64/15.2-RELEASE/"
+bsdinstall distfetch
 
 # run installer if enabled or output help text
 if [ "$run_installer" -ne 0 ]; then

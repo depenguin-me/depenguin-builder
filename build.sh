@@ -22,7 +22,7 @@
 # 2025-12-08: Add support for 15.0 release, uses the DVD install media not CD, reduce disk space check to 5 GB
 # 2026-03-22: Add support for 14.4 release
 # 2026-06-22: Add support for 15.1 release, uses the DVD install media not CD, increase MFSROOT_MAXSIZE
-# 2026-12-18: Add support for 15.2 release, uses the DVD install media not CD,  pkgbase install not traditional
+# 2026-12-18: Add support for 15.2 release, uses the DVD install media not CD
 
 # this script must be run as root
 if [ "$EUID" -ne 0 ]; then

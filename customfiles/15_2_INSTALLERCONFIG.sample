@@ -1,9 +1,6 @@
-#legacy#DISTRIBUTIONS="kernel.txz base.txz"
-#legacy#BSDINSTALL_DISTSITE="https://download.freebsd.org/releases/amd64/15.2-RELEASE/"
-#legacy#BSDINSTALL_DISTDIR="/tmp"
-# new: 15.2 defaults to pkgbase using COMPONENTS not DISTRIBUTIONS
-COMPONENTS="base debug"
-#
+DISTRIBUTIONS="kernel.txz base.txz"
+BSDINSTALL_DISTSITE="https://download.freebsd.org/releases/amd64/15.2-RELEASE/"
+BSDINSTALL_DISTDIR="/tmp"
 INTERFACES="%%interface%%"
 RELEASE="15.2"
 GEOM="%%disks%%"
